@@ -1,4 +1,5 @@
 import { Reveal } from '../lib/motion'
+import { CONTACT_EMAIL } from '../lib/contact'
 
 export default function Contact() {
   return (
@@ -29,6 +30,12 @@ export default function Contact() {
             </div>
 
             <dl className="contact__facts">
+              <div>
+                <dt>Email</dt>
+                <dd>
+                  <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+                </dd>
+              </div>
               <div>
                 <dt>Response time</dt>
                 <dd>Within 1 working day</dd>

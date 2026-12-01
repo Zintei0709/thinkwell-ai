@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react'
+import { CONTACT_EMAIL } from '../lib/contact'
 
 // Messages are emailed by Web3Forms (https://web3forms.com). Each access key
 // delivers to the one inbox it was created for, and Web3Forms' free plan has no
@@ -7,12 +8,12 @@ import { useEffect, useRef, useState, type FormEvent } from 'react'
 // are safe in client-side code. To add an inbox, create a key for it at
 // web3forms.com and append it to this list.
 const WEB3FORMS_ACCESS_KEYS = [
-  'd6b992a5-95c8-4d3d-a682-4debf83d4596', // primary inbox (CONTACT_EMAIL)
+  'd6b992a5-95c8-4d3d-a682-4debf83d4596', // original Gmail inbox
   'fa8857d7-edd1-4df2-94ac-7662883c9cf4', // team inbox 2
   '895ab027-2f03-4238-ae18-f82a30ad69c7', // team inbox 3
   '4313e972-0535-4ff1-894c-914f36c23f6c', // business inbox (@thinkwell-ai.online)
 ]
-const CONTACT_EMAIL = 'whaletera@gmail.com'
+
 
 // Serverless endpoint (contact-api/ in this repo, hosted on Vercel) that
 // forwards each message to the team's Telegram bot. The bot token stays on

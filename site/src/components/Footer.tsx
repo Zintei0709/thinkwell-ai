@@ -1,4 +1,5 @@
 import LogoMark from './LogoMark'
+import { CONTACT_EMAIL } from '../lib/contact'
 
 export default function Footer() {
   return (
@@ -31,8 +32,9 @@ export default function Footer() {
             <div>
               <p className="footer__label">Contact</p>
               <a href="#contact-form">Start a conversation</a>
+              <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
               <a href="https://thinkwell-ai.online/">thinkwell-ai.online</a>
-              <a href="mailto:whaletera@gmail.com?subject=Careers%20at%20ThinkWell%20AI">
+              <a href={`mailto:${CONTACT_EMAIL}?subject=Careers%20at%20ThinkWell%20AI`}>
                 Careers
               </a>
             </div>

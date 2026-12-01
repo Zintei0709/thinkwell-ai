@@ -2156,6 +2156,17 @@ em {
   color: #fff;
 }
 
+.contact__facts dd a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(255, 255, 255, 0.4);
+}
+
+.contact__facts dd a:hover {
+  text-decoration-color: #fff;
+}
+
 .contact-form {
   position: fixed;
   inset: 0;
