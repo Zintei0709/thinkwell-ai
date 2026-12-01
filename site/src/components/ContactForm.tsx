@@ -10,6 +10,7 @@ const WEB3FORMS_ACCESS_KEYS = [
   'd6b992a5-95c8-4d3d-a682-4debf83d4596', // primary inbox (CONTACT_EMAIL)
   'fa8857d7-edd1-4df2-94ac-7662883c9cf4', // team inbox 2
   '895ab027-2f03-4238-ae18-f82a30ad69c7', // team inbox 3
+  '4313e972-0535-4ff1-894c-914f36c23f6c', // business inbox (@thinkwell-ai.online)
 ]
 const CONTACT_EMAIL = 'whaletera@gmail.com'
 
